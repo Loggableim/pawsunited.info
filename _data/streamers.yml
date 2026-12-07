@@ -1,85 +1,52 @@
 # PAWS UNITED - Featured Creators / Streamers
 # Schema:
-#   - name: Creator display name
-#     handle: Social media handle
-#     tiktok: Full TikTok profile URL
-#     avatar: Avatar image path (relative to site root)
-#     status: Stream status (Online, Offline, Live)
+#   - name: Anzeigename
+#     handle: Handle bzw. Hinweis (z. B. @tiktokname)
+#     tiktok / youtube / twitch: vollstaendige Profil-URL (optional, nur verifizierte Links)
+#     avatar: Bildpfad relativ zur Site-Root (optional, sonst Initiale)
+# Der Live-Status kommt aus assets/data/live-status.json (scripts/live_status.py).
+# Die Namen muessen mit scripts/live_status.py uebereinstimmen.
 
 - name: "FeuerFuchs"
   handle: "@derfeuerfuchs"
   tiktok: "https://www.tiktok.com/@derfeuerfuchs"
   avatar: "assets/images/avatars/derfeuerfuchs.jpeg"
-  status: "Offline"
 
 - name: "Bouizs Spiros"
   handle: "@boz12427"
   tiktok: "https://www.tiktok.com/@boz12427"
+  youtube: "https://www.youtube.com/@bouizs"
   avatar: "assets/images/avatars/boz12427.jpeg"
-  status: "Offline"
 
 - name: "Pup Cid"
   handle: "@pupcid"
   tiktok: "https://www.tiktok.com/@pupcid"
   avatar: "assets/images/avatars/pupcid.jpeg"
-  status: "Offline"
 
 - name: "wrexythefurry"
   handle: "@wrexyfurry"
   tiktok: "https://www.tiktok.com/@wrexyfurry"
   avatar: "assets/images/avatars/wrexythefurry.jpeg"
-  status: "Offline"
 
 - name: "tombluedragon"
   handle: "@tombluedragon"
   tiktok: "https://www.tiktok.com/@tombluedragon"
   avatar: "assets/images/avatars/tombluedragon.jpeg"
-  status: "Offline"
 
 - name: "sabari94"
   handle: "@sabari94_official"
   tiktok: "https://www.tiktok.com/@sabari94_official"
   avatar: "assets/img/characters/sabari.png"
-  status: "Offline"
-
-- name: "noctobun"
-  handle: "@noctobun"
-  tiktok: "https://www.tiktok.com/@noctobun"
-  avatar: "assets/img/characters/nocto.png"
-  status: "Offline"
-
-- name: "Virox Bloodfang"
-  handle: "@viroxbloodfang"
-  tiktok: "https://www.tiktok.com/@viroxbloodfang"
-  avatar: "assets/img/characters/viroxbloodfang.png"
-  status: "Offline"
-
-- name: "Chef Mahlzeit"
-  handle: "@chefmahlzeit"
-  tiktok: "https://www.tiktok.com/@chefmahlzeit"
-  avatar: "assets/img/characters/chefmahlzeit.png"
-  status: "Offline"
-
-- name: "Xais & Mojita"
-  handle: "@xais_mojita"
-  tiktok: "https://www.tiktok.com/@xais_mojita"
-  avatar: "assets/img/characters/xaismojita.png"
-  status: "Offline"
 
 - name: "Keksi"
   handle: "@keksesindtoll"
   tiktok: "https://www.tiktok.com/@keksesindtoll"
   avatar: "assets/img/streamers/keksi5.png"
-  status: "Offline"
-
-- name: "Fluxflauschpaw"
-  handle: "@fluxflauschpaw"
-  tiktok: "https://www.tiktok.com/@fluxflauschpaw"
-  avatar: "assets/img/streamers/fluxflauschpaw.png"
-  status: "Offline"
 
 - name: "Atamiel Fuchs"
   handle: "@atamiel_fuchs"
   tiktok: "https://www.tiktok.com/@atamiel_fuchs"
   avatar: "assets/img/streamers/atamiel.png"
-  status: "Offline"
+
+- name: "Velo / Raptorarea"
+  handle: "VRChat: RaptorArea"

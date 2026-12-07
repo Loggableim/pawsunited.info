@@ -9,7 +9,6 @@
   <ul class="nav-links">
     <li><a href="{% if page.lang == 'de' %}/#streamers{% else %}/{{ page.lang }}/#streamers{% endif %}">{{ page.nav_creators | default: "Creators" }}</a></li>
     <li><a href="{% if page.lang == 'de' %}/#features{% else %}/{{ page.lang }}/#features{% endif %}">{{ page.nav_features | default: "Features" }}</a></li>
-    <li><a href="{% if page.lang == 'de' %}/servers/{% else %}/{{ page.lang }}/servers/{% endif %}">{{ page.nav_servers | default: "Servers" }}</a></li>
     <li><a href="{% if page.lang == 'de' %}/#team{% else %}/{{ page.lang }}/#team{% endif %}">{{ page.nav_team | default: "Team" }}</a></li>
     <li class="nav-lang-wrap">
       <button class="nav-lang-btn" onclick="this.parentElement.classList.toggle('open')">
@@ -29,7 +28,7 @@
         {% endfor %}
       </ul>
     </li>
-    <li><a href="https://discord.gg/pawsunited" class="nav-discord" target="_blank">[ {{ page.nav_join | default: "Join" }} ]</a></li>
+    <li><a href="https://discord.gg/GujDywyWCF" class="nav-discord" target="_blank">[ {{ page.nav_join | default: "Join" }} ]</a></li>
   </ul>
   <button class="hamburger-btn" id="hamburgerBtn" aria-label="{{ page.nav_menu | default: 'Menü öffnen' }}">☰</button>
 </nav>
@@ -38,7 +37,6 @@
 <div class="mobile-menu" id="mobileMenu">
   <a href="{% if page.lang == 'de' %}/#streamers{% else %}/{{ page.lang }}/#streamers{% endif %}" class="mobile-link">{{ page.nav_creators | default: "Creators" }}</a>
   <a href="{% if page.lang == 'de' %}/#features{% else %}/{{ page.lang }}/#features{% endif %}" class="mobile-link">{{ page.nav_features | default: "Features" }}</a>
-  <a href="{% if page.lang == 'de' %}/servers/{% else %}/{{ page.lang }}/servers/{% endif %}" class="mobile-link">{{ page.nav_servers | default: "Servers" }}</a>
   <a href="{% if page.lang == 'de' %}/#team{% else %}/{{ page.lang }}/#team{% endif %}" class="mobile-link">{{ page.nav_team | default: "Team" }}</a>
-  <a href="https://discord.gg/pawsunited" class="mobile-discord" target="_blank">[ {{ page.nav_discord_mobile | default: "Discord beitreten" }} ]</a>
+  <a href="https://discord.gg/GujDywyWCF" class="mobile-discord" target="_blank">[ {{ page.nav_discord_mobile | default: "Discord beitreten" }} ]</a>
 </div>

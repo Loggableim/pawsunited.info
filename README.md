@@ -10,7 +10,7 @@ PAWS UNITED ist eine Gaming-Community mit Fokus auf Furry-Kultur, Creator-Unters
 
 ## Features
 
-- **🎮 Game Server** — ARK, Minecraft (Bedrock & Java), C&C Red Alert, GTA V
+- **🎮 Game Server** — derzeit pausiert (offline), /servers zeigt einen Hinweis
 - **🎥 Creator Support** — Streamer & Content Creator aus verschiedenen Plattformen
 - **🛠️ Team gesucht** — Moderatoren, GameMaster und Admins
 - **🐾 Furry-freundlich** — Offene und inklusive Community
@@ -37,13 +37,10 @@ Besuche `http://localhost:4000` um die Seite anzuzeigen.
 ```
 ├── _config.yml           # Jekyll Konfiguration
 ├── _data/
-│   ├── servers.yml       # Game Server Daten
 │   ├── streamers.yml     # Creator Daten
 │   └── team-roles.yml    # Team-Rollen
 ├── _includes/            # Wiederverwendbare Komponenten
 │   ├── hero.html
-│   ├── servers.html
-│   ├── server-card.html
 │   ├── team.html
 │   ├── creators.html
 │   ├── creator-card.html
@@ -70,19 +67,6 @@ Bearbeite `_data/streamers.yml` um Creator hinzuzufügen oder zu ändern:
     - "youtube"
     - "twitch"
   tagline: "Kurze Beschreibung"
-```
-
-### Game Server hinzufügen
-
-Bearbeite `_data/servers.yml`:
-
-```yaml
-- name: "Server Name"
-  game: "Game Title"
-  panel_url: "https://panel.pawsunited.info/c/..."
-  description: "Server Beschreibung"
-  status: "online"  # online, offline, maintenance
-  vibe: "Community-Vibe"
 ```
 
 ## Design System

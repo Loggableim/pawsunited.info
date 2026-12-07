@@ -2,16 +2,25 @@
 
 <div class="streamer-grid">
   {% for s in streamers %}
-  <a href="{{ s.tiktok }}" target="_blank" class="streamer-card">
-    <div class="streamer-avatar"><img src="/{{ s.avatar }}" alt="{{ s.name }}"></div>
-    <div class="name">{{ s.name }}</div>
-    <div class="handle">{{ s.handle }}</div>
-    {% assign status_class = 'streamer-badge--off' %}
-    {% assign status_text = s.status | default: 'Offline' %}
-    {% if s.status == 'Live' or s.status == 'Online' %}
-      {% assign status_class = 'streamer-badge--live' %}
+  {% assign primary = s.tiktok | default: s.twitch | default: s.youtube %}
+  <div class="streamer-card" data-name="{{ s.name }}">
+    {% if primary %}<a class="streamer-main" href="{{ primary }}" target="_blank" rel="noopener noreferrer">{% else %}<div class="streamer-main">{% endif %}
+      {% if s.avatar %}
+      <div class="streamer-avatar"><img src="/{{ s.avatar }}" alt="{{ s.name }}" loading="lazy"></div>
+      {% else %}
+      <div class="streamer-avatar streamer-avatar--initial" aria-hidden="true">{{ s.name | slice: 0, 1 | upcase }}</div>
+      {% endif %}
+      <div class="name">{{ s.name }}</div>
+      <div class="handle">{{ s.handle }}</div>
+    {% if primary %}</a>{% else %}</div>{% endif %}
+    {% if s.tiktok or s.youtube or s.twitch %}
+    <div class="streamer-links">
+      {% if s.tiktok %}<a href="{{ s.tiktok }}" target="_blank" rel="noopener noreferrer">TikTok</a>{% endif %}
+      {% if s.youtube %}<a href="{{ s.youtube }}" target="_blank" rel="noopener noreferrer">YouTube</a>{% endif %}
+      {% if s.twitch %}<a href="{{ s.twitch }}" target="_blank" rel="noopener noreferrer">Twitch</a>{% endif %}
+    </div>
     {% endif %}
-    <span class="streamer-badge {{ status_class }}">{{ status_text }}</span>
-  </a>
+    <span class="streamer-badge streamer-badge--live" hidden>LIVE</span>
+  </div>
   {% endfor %}
 </div>

@@ -4,7 +4,7 @@
       {% if item.ip %}
     <span>{{ item.ip }}</span>
       {% elsif item.live %}
-    <span><span class="lv">🔴</span> <span class="lv">{{ item.count }}</span> {{ item.label }}</span>
+    <span><span class="lv">🔴</span> <span class="lv live-count">{{ item.count }}</span> {{ item.label }}</span>
       {% elsif item.label %}
     <span>👥 <span class="hl">{{ item.count }}</span> {{ item.label }}</span>
       {% else %}

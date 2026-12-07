@@ -1,6 +1,6 @@
 # Site settings
 title: PAWS UNITED
-description: Furry-freundliche Gaming Community mit eigenen Game Servern, Creator-Support und Events.
+description: Furry-freundliche Community mit Streamern, Creator-Bereichen und Events.
 url: "https://pawsunited.info"
 baseurl: ""
 
@@ -32,7 +32,7 @@ defaults:
       layout: default
 
 # Social links
-discord_invite: "https://discord.gg/pawsunited"
+discord_invite: "https://discord.gg/GujDywyWCF"
 social:
   twitter: ""
   instagram: ""

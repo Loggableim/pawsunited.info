@@ -11,15 +11,22 @@
   {% include nav.html %}
   {% include hero.html %}
 
+  <div id="streamers">
   {% if page.lang == 'de' %}
     {% include streamer_grid.html %}
   {% else %}
     {% include acquisition_grid.html %}
   {% endif %}
+  </div>
 
+  <div id="features">
   {% include features.html %}
-  {% include servers.html %}
+  </div>
+
+  <div id="team">
   {% include team.html %}
+  </div>
+
   {% include cta.html %}
   {% include stats.html %}
   {% include footer.html %}

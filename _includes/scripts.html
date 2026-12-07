@@ -43,11 +43,26 @@ if (canvas) {
 const mt = document.getElementById('marqueeTrack');
 if (mt) mt.innerHTML += mt.innerHTML;
 
-// ── Live counts ──
-const oc = document.getElementById('onlineCount');
-const lc = document.getElementById('liveCount');
-if (oc) setInterval(() => { oc.textContent = 42 + Math.floor(Math.random() * 14); }, 18000);
-if (lc) { let i = 0; const arr = ['0','0','1','0','0','0','2','0','1']; setInterval(() => { lc.textContent = arr[i % arr.length]; i++; }, 28000); }
+// ── Live-Status (assets/data/live-status.json, alle ~5 Min vom Collector) ──
+fetch('/assets/data/live-status.json', { cache: 'no-store' })
+  .then(function(r) { return r.ok ? r.json() : null; })
+  .then(function(j) {
+    if (!j) return;
+    var age = Date.now() - Date.parse(j.timestamp);
+    var stale = isNaN(age) || age > 45 * 60 * 1000;
+    var n = stale ? '–' : (typeof j.live_count === 'number' ? j.live_count : '–');
+    document.querySelectorAll('.live-count').forEach(function(el) { el.textContent = n; });
+    if (stale) return;
+    var live = (j.live_streamers || []).map(String);
+    document.querySelectorAll('.streamer-card[data-name]').forEach(function(c) {
+      if (live.indexOf(c.getAttribute('data-name')) > -1) {
+        c.classList.add('is-live');
+        var b = c.querySelector('.streamer-badge--live');
+        if (b) b.hidden = false;
+      }
+    });
+  })
+  .catch(function() {});
 
 // ── SERVER CAROUSEL ──
 (function() {

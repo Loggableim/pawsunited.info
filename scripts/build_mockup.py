@@ -274,7 +274,7 @@ html = f'''<!DOCTYPE html>
     <li><a href="#features">Features</a></li>
     <li><a href="#servers">Server</a></li>
     <li><a href="#team">Team</a></li>
-    <li><a href="https://discord.gg/pawsunited" class="nav-discord" target="_blank">[ Join ]</a></li>
+    <li><a href="https://discord.gg/GujDywyWCF" class="nav-discord" target="_blank">[ Join ]</a></li>
   </ul>
 </nav>
 
@@ -286,7 +286,7 @@ html = f'''<!DOCTYPE html>
     <h1 class="glitch" data-text="PAWS UNITED">PAWS UNITED</h1>
     <p class="hero-sub">Furry-friendly gaming community. Dedicated servers, daily streams, zero toxicity.</p>
     <div class="hero-actions">
-      <a href="https://discord.gg/pawsunited" class="btn-neon btn-neon--pink" target="_blank">▸ Join Discord</a>
+      <a href="https://discord.gg/GujDywyWCF" class="btn-neon btn-neon--pink" target="_blank">▸ Join Discord</a>
       <a href="#streamers" class="btn-neon btn-neon--cyan">Meet the Pack</a>
     </div>
   </div>
@@ -378,7 +378,7 @@ html += '''  </div>
     <div class="section-label">▸ 05 · Join</div>
     <h2 style="margin-bottom:0.75rem;">Ready to <span class="gradient-text">Rise?</span></h2>
     <p style="color:var(--text2);max-width:480px;margin:0 auto 2rem;font-size:0.95rem;">Where paws unite, legends rise. 306 members are waiting for you.</p>
-    <a href="https://discord.gg/pawsunited" class="btn-neon btn-neon--pink" target="_blank">▸ Join the Pack — Free</a>
+    <a href="https://discord.gg/GujDywyWCF" class="btn-neon btn-neon--pink" target="_blank">▸ Join the Pack — Free</a>
   </div>
 </section>
 
@@ -396,11 +396,11 @@ html += '''  </div>
       <h4>Community</h4>
       <a href="#streamers">Creators</a>
       <a href="#team">Team</a>
-      <a href="https://discord.gg/pawsunited">Discord</a>
+      <a href="https://discord.gg/GujDywyWCF">Discord</a>
     </div>
     <div>
       <h4>Connect</h4>
-      <a href="https://discord.gg/pawsunited">Discord</a>
+      <a href="https://discord.gg/GujDywyWCF">Discord</a>
       <a href="https://tiktok.com/@pawsunited">TikTok</a>
     </div>
     <div class="footer-logo-col">

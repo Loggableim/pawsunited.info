@@ -1,26 +1,33 @@
-{% assign c = site.data.content[page.lang] %}
 {% assign site_lang = page.lang | default: 'de' %}
+{% if site_lang == 'de' %}
+  {% assign legal_url = '/impressum/' %}
+  {% assign legal_label = 'Impressum' %}
+  {% assign privacy_url = '/datenschutz/' %}
+  {% assign privacy_label = 'Datenschutz' %}
+{% else %}
+  {% assign legal_url = '/en/legal-notice/' %}
+  {% assign legal_label = 'Legal Notice' %}
+  {% assign privacy_url = '/en/privacy/' %}
+  {% assign privacy_label = 'Privacy Policy' %}
+{% endif %}
 
 <footer>
   <div class="footer-grid">
     <div>
-      <h4>{{ page.footer_servers | default: "Servers" }}</h4>
-      <p style="margin-bottom:1rem;">play.pawsunited.info</p>
-      <a href="{% if site_lang == 'de' %}/servers/{% else %}/{{ site_lang }}/servers/{% endif %}">Minecraft</a>
-      <a href="{% if site_lang == 'de' %}/servers/{% else %}/{{ site_lang }}/servers/{% endif %}">ARK</a>
-      <a href="{% if site_lang == 'de' %}/servers/{% else %}/{{ site_lang }}/servers/{% endif %}">GTA V</a>
-      <a href="{% if site_lang == 'de' %}/servers/{% else %}/{{ site_lang }}/servers/{% endif %}">C&amp;C</a>
-    </div>
-    <div>
       <h4>{{ page.footer_community | default: "Community" }}</h4>
       <a href="{% if site_lang == 'de' %}/#streamers{% else %}/{{ site_lang }}/#streamers{% endif %}">{{ page.footer_creators | default: "Creators" }}</a>
       <a href="{% if site_lang == 'de' %}/#team{% else %}/{{ site_lang }}/#team{% endif %}">{{ page.nav_team | default: "Team" }}</a>
-      <a href="https://discord.gg/pawsunited">Discord</a>
+      <a href="https://discord.gg/GujDywyWCF">Discord</a>
     </div>
     <div>
       <h4>{{ page.footer_connect | default: "Connect" }}</h4>
-      <a href="https://discord.gg/pawsunited">Discord</a>
+      <a href="https://discord.gg/GujDywyWCF">Discord</a>
       <a href="https://tiktok.com/@pawsunited">TikTok</a>
+    </div>
+    <div>
+      <h4>{% if site_lang == 'de' %}Rechtliches{% else %}Legal{% endif %}</h4>
+      <a href="{{ legal_url }}">{{ legal_label }}</a>
+      <a href="{{ privacy_url }}">{{ privacy_label }}</a>
     </div>
     <div class="footer-logo-col">
       <img src="/assets/img/logos/pawsunited-alt.png" alt="PAWS UNITED">
@@ -30,6 +37,6 @@
   <div class="footer-bottom">
     <span>© 2026 PAWS UNITED</span>
     <span>{{ page.footer_tagline | default: "Where Paws Unite, Legends Rise" }}</span>
-    <span>play.pawsunited.info</span>
+    <span>pawsunited.info</span>
   </div>
 </footer>

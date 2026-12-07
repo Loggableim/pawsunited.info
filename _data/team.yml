@@ -1,29 +1,49 @@
-# PAWS UNITED - Team Members
+# PAWS UNITED - Team (Stand: Discord-Rollen, 7. Dezember 2026)
 # Schema:
-#   - initial: Single letter initial for avatar display
-#     name: Member display name
-#     role: Member role / position
+#   - initial: Anfangsbuchstabe fuer die Karte
+#     name: Anzeigename
+#     role: Rolle
+
+- initial: "P"
+  name: "Pup Cid"
+  role: "Owner"
 
 - initial: "S"
-  name: "Scorpion"
-  role: "Moderator"
+  name: "Sabari94"
+  role: "Administrator"
 
-- initial: "K"
-  name: "Kitsus Gehirn"
-  role: "Moderator"
+- initial: "G"
+  name: "GhostbunnyWoo"
+  role: "Administrator"
+
+- initial: "F"
+  name: "FeuerFuchs"
+  role: "Administrator"
 
 - initial: "B"
   name: "Bouizs Spiros"
-  role: "Moderator, Tech"
+  role: "Administrator"
 
-- initial: "M"
-  name: "Mordessa"
+- initial: "K"
+  name: "Kitsus Gehirn"
+  role: "Administrator"
+
+- initial: "V"
+  name: "Velo"
+  role: "Head Moderator"
+
+- initial: "S"
+  name: "Scorpion"
+  role: "Head Moderator"
+
+- initial: "T"
+  name: "TomBlueDragon"
   role: "Moderator"
 
 - initial: "K"
   name: "Kawumm"
   role: "Moderator"
 
-- initial: "S"
-  name: "SilberFuchs"
+- initial: "W"
+  name: "Wrexy"
   role: "Moderator"

@@ -20,15 +20,10 @@ CHANNEL_TO_STREAMER = {
     1460655580476604477: {"name": "tombluedragon", "handle": "@tombluedragon"},
     1462840115528339587: {"name": "wrexythefurry", "handle": "@wrexyfurry"},
     1467671209163358278: {"name": "sabari94", "handle": "@sabari94_official"},
-    1485577060268376136: {"name": "noctobun", "handle": "@noctobun"},
-    1497635980830576760: {"name": "noctobun", "handle": "@noctobun"},
     1483188063185403975: {"name": "Keksi", "handle": "@keksesindtoll"},
     1483188117367427104: {"name": "Keksi", "handle": "@keksesindtoll"},
-    1497637366347862316: {"name": "Xais & Mojita", "handle": "@xais_mojita"},
-    1497659581646766080: {"name": "Chef Mahlzeit", "handle": "@chefmahlzeit"},
-    1498094672961212426: {"name": "Virox Bloodfang", "handle": "@viroxbloodfang"},
-    1499110083509096510: {"name": "Fluxflauschpaw", "handle": "@fluxflauschpaw"},
     1505261216057004224: {"name": "Atamiel Fuchs", "handle": "@atamiel_fuchs"},
+    1505631600514171011: {"name": "Velo / Raptorarea", "handle": "VRChat: RaptorArea"},
 }
 
 # Also map by category parent ID (fallback)
@@ -39,13 +34,9 @@ CATEGORY_TO_STREAMER = {
     1460654545544675470: {"name": "tombluedragon", "handle": "@tombluedragon"},
     1462839773608673436: {"name": "wrexythefurry", "handle": "@wrexyfurry"},
     1467584116005408769: {"name": "sabari94", "handle": "@sabari94_official"},
-    1485576938478239805: {"name": "noctobun", "handle": "@noctobun"},
     1483187660217651271: {"name": "Keksi", "handle": "@keksesindtoll"},
-    1497636124729020597: {"name": "Xais & Mojita", "handle": "@xais_mojita"},
-    1497659381934854305: {"name": "Chef Mahlzeit", "handle": "@chefmahlzeit"},
-    1498094410678931536: {"name": "Virox Bloodfang", "handle": "@viroxbloodfang"},
-    1499109900037656737: {"name": "Fluxflauschpaw", "handle": "@fluxflauschpaw"},
     1505258745645502504: {"name": "Atamiel Fuchs", "handle": "@atamiel_fuchs"},
+    1505630540504629429: {"name": "Velo / Raptorarea", "handle": "VRChat: RaptorArea"},
 }
 
 def find_streamer(vc_id, category_id):

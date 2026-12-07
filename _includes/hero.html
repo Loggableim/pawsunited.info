@@ -18,19 +18,19 @@
           <div class="glow-card live">
             <div class="live-pulse"></div>
             <span class="live-label">{{ card.label }}</span>
-            <div class="num">{{ card.num }}</div>
+            <div class="num live-count">{{ card.num }}</div>
             <div class="lbl">{{ card.lbl }}</div>
           </div>
         {% else %}
           <div class="glow-card">
-            <div class="num">{{ card.num }}</div>
+            <div class="num">{% if card.auto == 'streamers' %}{{ site.data.streamers | size }}{% else %}{{ card.num }}{% endif %}</div>
             <div class="lbl">{{ card.lbl }}</div>
           </div>
         {% endif %}
       {% endfor %}
     </div>
     <div class="burst-btn-group">
-      <a href="https://discord.gg/pawsunited" class="btn-burst btn-burst--primary" target="_blank">{{ p }} <span class="sub">{{ ps }}</span></a>
+      <a href="https://discord.gg/GujDywyWCF" class="btn-burst btn-burst--primary" target="_blank">{{ p }} <span class="sub">{{ ps }}</span></a>
       <a href="#streamers" class="btn-burst btn-burst--secondary">{{ s }} <span class="sub">{{ ss }}</span></a>
     </div>
   </div>
