@@ -29,7 +29,7 @@
   "foundingDate": "2024",
   "sameAs": [
     "https://discord.gg/GujDywyWCF",
-    "https://tiktok.com/@pawsunited"
+    "https://tiktok.com/@pupcid"
   ]
 }
 </script>
@@ -40,6 +40,7 @@
 <!-- SEO: hreflang + canonical -->
 {% assign site_lang = page.lang | default: 'de' %}
 {% assign languages = site.data.locales.languages %}
+{% if page.url == languages[site_lang].path %}
 {% for lang_hash in languages %}
   {% assign lc = lang_hash[0] %}
   {% assign lang_data = lang_hash[1] %}
@@ -51,8 +52,8 @@
 {% endfor %}
 {% assign xdefault_lang = languages['en'] %}
 <link rel="alternate" href="https://pawsunited.info{{ xdefault_lang.path }}" hreflang="x-default" />
-{% assign canon_path = languages[site_lang].path | default: '/' %}
-<link rel="canonical" href="https://pawsunited.info{{ canon_path }}" />
+{% endif %}
+<link rel="canonical" href="{{ page.url | absolute_url }}" />
 <meta name="robots" content="index, follow">
 
 <script>
